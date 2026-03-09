@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">కృషి దృష్టి</string>
+    <string name="app_tagline">ఫోటो తీదువుడు. గుర్తుపెట్టుకు. చికిత్స చేయు.</string>
+    
+    <!-- Navigation -->
+    <string name="nav_home">హోమ్</string>
+    <string name="nav_scan">స్కాన్</string>
+    <string name="nav_history">చరిత్ర</string>
+    <string name="nav_weather"> వాతావరణం</string>
+    <string name="nav_encyclopedia">ఎన్సైక్లోపీడియ</string>
+    <string name="nav_faq">FAQ</string>
+    <string name="nav_soil"> నేల</string>
+    <string name="nav_settings">అమర్పులు</string>
+    
+    <!-- Home Screen -->
+    <string name="welcome_message">కృషి దృష్టికి స్వాగతం</string>
+    <string name="quick_scan">త్వరిత スキャン</string>
+    <string name="recent_scans">ఇటు వాటి スキャン</string>
+    <string name="weather_update">वातावरण अद्यतन</string>
+    <string name="soil_health">నేల ఆరోగ్యం</string>
+    
+    <!-- Scan Screen -->
+    <string name="point_camera_at_leaf">కamerа पत्तीकडे लावा</string>
+    <string name="tap_to_capture">कैप्चर करण्यासाठी टैप करा</string>
+    <string name="analyzing">विश्लेषण होत आहे…</string>
+    <string name="select_from_gallery">गैलरीमधून निवडा</string>
+    <string name="take_photo">फोटो घ्या</string>
+    
+    <!-- Result Screen -->
+    <string name="detection_result">शोध परिणाम</string>
+    <string name="disease_detected">रोग आढळला</string>
+    <string name="plant_healthy">झाड निरोगी आहे</string>
+    <string name="confidence">विश्वास</string>
+    <string name="treatment">उपचार</string>
+    <string name="chemical_treatment">रासायनिक उपचार</string>
+    <string name="organic_treatment">सेंवढीय उपचार</string>
+    <string name="prevention">प्रतिबंधक टिपा</string>
+    <string name="symptoms">लक्षणे</string>
+    <string name="save_result">परिणाम साठवा</string>
+    <string name="share_result">शेअर करा</string>
+    
+    <!-- History Screen -->
+    <string name="scan_history">स्कॅन इतिहास</string>
+    <string name="no_history">अद्याप कोणताही स्कॅन नाही</string>
+    <string name="clear_history">इतिहास साफ करा</string>
+    <string name="delete_scan">हटवा</string>
+    
+    <!-- Weather Screen -->
+    <string name="current_weather">सध्याचे वातावरण</string>
+    <string name="forecast">७ दिवसांचा अंदाज</string>
+    <string name="temperature">तापमान</string>
+    <string name="humidity">आर्द्रता</string>
+    <string name="wind_speed">वाऱ्याची गती</string>
+    <string name="rainfall">पाऊस</string>
+    <string name="location_required">हवामानासाठी स्थान आवश्यक</string>
+    <string name="enable_location">स्थान सक्षम करा</string>
+    
+    <!-- Encyclopedia -->
+    <string name="crop_encyclopedia">पिक विश्वकोश</string>
+    <string name="search_crops">पिक शोधा</string>
+    <string name="common_diseases">सामान्य रोग</string>
+    <string name="crop_details">पिक तपशील</string>
+    <string name="season">मोसम</string>
+    <string name="sowing_time">पेरणीची वेळ</string>
+    <string name="harvest_time">कापणीची वेळ</string>
+    <string name="soil_type">मातीचा प्रकार</string>
+    <string name="water_needs">पाण्याची गरज</string>
+    
+    <!-- FAQ -->
+    <string name="kcc_faq">किसान कॉल सेंटर FAQ</string>
+    <string name="search_faq">प्रश्न शोधा</string>
+    <string name="no_results">काहीच परिणाम नाही</string>
+    
+    <!-- Soil -->
+    <string name="soil_dashboard">माती डॅशबोर्ड</string>
+    <string name="soil_test">माती चाचणी</string>
+    <string name="fertilizer_calculator">खत कॅल्क्युलेटर</string>
+    <string name="soil_moisture">माती ओलावा</string>
+    <string name="soil_health_card">माती आरोग्य कार्ड</string>
+    <string name="enter_soil_values">माती मूल्ये प्रविष्ट करा</string>
+    <string name="nitrogen">नायट्रोजन (N)</string>
+    <string name="phosphorus">फॉस्फरस (P)</string>
+    <string name="potassium">पोटॅशियम (K)</string>
+    <string name="ph_level">pH स्तर</string>
+    <string name="ec_value">EC मूल्य</string>
+    <string name="organic_carbon">सेंवढीय कार्बन</string>
+    <string name="soil_type_label">मातीचा प्रकार</string>
+    <string name="analyze_soil">मातीचे विश्लेषण करा</string>
+    <string name="health_score">आरोग्य स्कोर</string>
+    <string name="recommendations">शिफारसी</string>
+    <string name="field_name">शेताचे नाव</string>
+    <string name="field_size">शेताचा आकार (एकर)</string>
+    
+    <!-- Settings -->
+    <string name="language">भाषा</string>
+    <string name="select_language">भाषा निवडा</string>
+    <string name="location">स्थान</string>
+    <string name="about">बद्दल</string>
+    <string name="version">आवृत्ती</string>
+    <string name="privacy_policy">गोपनीयता धोरण</string>
+    <string name="terms_of_service">सेवा अटी</string>
+    
+    <!-- Common -->
+    <string name="loading">लोड होत आहे…</string>
+    <string name="error">त्रुटी</string>
+    <string name="retry">पुन्हा प्रयत्न करा</string>
+    <string name="ok">ठीक आहे</string>
+    <string name="cancel">रद्द करा</string>
+    <string name="save">जतन करा</string>
+    <string name="delete">हटवा</string>
+    <string name="search">शोधा</string>
+    <string name="no_internet">इंटरनेट नाही</string>
+    <string name="permission_required">परवानगी आवश्यक</string>
+    <string name="camera_permission_message">झाडांची ओळख करण्यासाठी कैमेरा परवानगी आवश्यक आहे</string>
+    <string name="location_permission_message">हवामान अपडेटसाठी लोकेशन परवानगी आवश्यक आहे</string>
+    <string name="grant_permission">परवानगी द्या</string>
+</resources>

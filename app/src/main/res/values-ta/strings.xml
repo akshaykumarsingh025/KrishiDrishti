@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">கிருஷி திருஷ்டி</string>
+    <string name="app_tagline">படமெடு. கண்டறி. சிகிச்சையளி.</string>
+    
+    <!-- Navigation -->
+    <string name="nav_home">முகப்பு</string>
+    <string name="nav_scan">ஸ்கேன்</string>
+    <string name="nav_history">வரலாறு</string>
+    <string name="nav_weather">வானிலை</string>
+    <string name="nav_encyclopedia">கலைக்களஞ்சியம்</string>
+    <string name="nav_faq">கேள்வி-பதில்</string>
+    <string name="nav_soil"> மண்</string>
+    <string name="nav_settings">அமைப்புகள்</string>
+    
+    <!-- Home Screen -->
+    <string name="welcome_message">கிருஷி திருஷ்டிக்கு வரவேற்கிறோம்</string>
+    <string name="quick_scan">விரைவு ஸ்கேன்</string>
+    <string name="recent_scans">சமீபத்திய ஸ்கேன்கள்</string>
+    <string name="weather_update">வானிலை அப்டேட்</string>
+    <string name="soil_health">மண் நலம்</string>
+    
+    <!-- Scan Screen -->
+    <string name="point_camera_at_leaf">கேமராவை இலைக்கு நோக்கவும்</string>
+    <string name="tap_to_capture">பிடிப்பதற்கு தட்டவும்</string>
+    <string name="analyzing">பகுப்பாய்வு…</string>
+    <string name="select_from_gallery">கேலரியில் தேர்வு செய்</string>
+    <string name="take_photo">படம் எடு</string>
+    
+    <!-- Result Screen -->
+    <string name="detection_result">கண்டறிதல் முடிவு</string>
+    <string name="disease_detected">நோய் கண்டறியப்பட்டது</string>
+    <string name="plant_healthy">தாவரம் ஆரோக்கியமானது</string>
+    <string name="confidence">நம்பகத்தன்மை</string>
+    <string name="treatment">சிகிச்சை</string>
+    <string name="chemical_treatment">வேதியியல் சிகிச்சை</string>
+    <string name="organic_treatment">இயல்பான சிகிச்சை</string>
+    <string name="prevention">தடுப்பு உதவிக்குறிப்புகள்</string>
+    <string name="symptoms">அறிகுறிகள்</string>
+    <string name="save_result">முடிவை சேமி</string>
+    <string name="share_result">பகிர்</string>
+    
+    <!-- History Screen -->
+    <string name="scan_history">ஸ்கேன் வரலாறு</string>
+    <string name="no_history">இன்னும் ஸ்கேன் வரலாறு இல்லை</string>
+    <string name="clear_history">வரலாறை அழி</string>
+    <string name="delete_scan">நீக்கு</string>
+    
+    <!-- Weather Screen -->
+    <string name="current_weather">தற்போதைய வானிலை</string>
+    <string name="forecast">7 நாள் முன்னறிவிப்பு</string>
+    <string name="temperature">வெப்பநிலை</string>
+    <string name="humidity">ஈரப்பதம்</string>
+    <string name="wind_speed">காற்று வேகம்</string>
+    <string name="rainfall">மழை</string>
+    <string name="location_required">வானிலைக்கு இடம் தேவை</string>
+    <string name="enable_location">இடத்தை இயக்கு</string>
+    
+    <!-- Encyclopedia -->
+    <string name="crop_encyclopedia">பயிர் கலைக்களஞ்சியம்</string>
+    <string name="search_crops">பயிர்களைத் தேடு</string>
+    <string name="common_diseases">பொதுவான நோய்கள்</string>
+    <string name="crop_details">பயிர் விவரங்கள்</string>
+    <string name="season">பருவம்</string>
+    <string name="sowing_time">விதைக்கும் நேரம்</string>
+    <string name="harvest_time">அறுவடை நேரம்</string>
+    <string name="soil_type">மண் வகை</string>
+    <string name="water_needs">தண்ணீர் தேவை</string>
+    
+    <!-- FAQ -->
+    <string name="kcc_faq">கைசன் கால் சென்டர் FAQ</string>
+    <string name="search_faq">கேள்விகளைத் தேடு</string>
+    <string name="no_results">முடிவுகள் இல்லை</string>
+    
+    <!-- Soil -->
+    <string name="soil_dashboard">மண் டாஷ்போர்டு</string>
+    <string name="soil_test">மண் பரிசோதனை</string>
+    <string name="fertilizer_calculator"> உர கணிப்பான்</string>
+    <string name="soil_moisture">மண் ஈரப்பதம்</string>
+    <string name="soil_health_card">மண் நல கார்டு</string>
+    <string name="enter_soil_values">மண் மதிப்புகளை உள்ளிடவும்</string>
+    <string name="nitrogen">நைட்ரஜன் (N)</string>
+    <string name="phosphorus">பாஸ்பரஸ் (P)</string>
+    <string name="potassium">பொட்டாசியம் (K)</string>
+    <string name="ph_level">pH நிலை</string>
+    <string name="ec_value">EC மதிப்பு</string>
+    <string name="organic_carbon">கரிம கார்பன்</string>
+    <string name="soil_type_label">மண் வகை</string>
+    <string name="analyze_soil">மண்ணை பகுப்பாய்வு செய்</string>
+    <string name="health_score">நல மதிப்பெண்</string>
+    <string name="recommendations">பரிந்துரைகள்</string>
+    <string name="field_name">வயல் பெயர்</string>
+    <string name="field_size">வயல் அளவு (ஏக்கர்)</string>
+    
+    <!-- Settings -->
+    <string name="language">மொழி</string>
+    <string name="select_language">மொழியைத் தேர்வுசெய்</string>
+    <string name="location">இடம்</string>
+    <string name="about">பற்றி</string>
+    <string name="version">பதிப்பு</string>
+    <string name="privacy_policy">தனியுரிமைக் கொள்கை</string>
+    <string name="terms_of_service">சேவை விதிமுறைகள்</string>
+    
+    <!-- Common -->
+    <string name="loading">ஏற்றுகிறது…</string>
+    <string name="error">பிழை</string>
+    <string name="retry">மீண்டும் முயற்சி</string>
+    <string name="ok">சரி</string>
+    <string name="cancel">ரத்து</string>
+    <string name="save">சேமி</string>
+    <string name="delete">நீக்கு</string>
+    <string name="search">தேடு</string>
+    <string name="no_internet">இணைய இணைப்பு இல்லை</string>
+    <string name="permission_required">அனுமதி தேவை</string>
+    <string name="camera_permission_message">தாவரங்களை ஸ்கேன் செய்ய கேமரா அனுமதி தேவை</string>
+    <string name="location_permission_message">வானிலை அப்டேட்களுக்கு இட அனுமதி தேவை</string>
+    <string name="grant_permission">அனுமதி வழங்கு</string>
+</resources>

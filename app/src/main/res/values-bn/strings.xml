@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">কৃষি দৃষ্টি</string>
+    <string name="app_tagline">ছবি তুলুন। চিহ্নিত করুন। চিকিৎসা করুন।</string>
+    
+    <!-- Navigation -->
+    <string name="nav_home">হোম</string>
+    <string name="nav_scan">স্ক্যান</string>
+    <string name="nav_history">ইতিহাস</string>
+    <string name="nav_weather">আবহাওয়া</string>
+    <string name="nav_encyclopedia">বিশ্বকোষ</string>
+    <string name="nav_faq">প্রশ্ন-উত্তর</string>
+    <string name="nav_soil">মাটি</string>
+    <string name="nav_settings">সেটিংস</string>
+    
+    <!-- Home Screen -->
+    <string name="welcome_message">কৃষি দৃষ্টিতে স্বাগতম</string>
+    <string name="quick_scan">দ্রুত স্ক্যান</string>
+    <string name="recent_scans">সাম্প্রতিক স্ক্যান</string>
+    <string name="weather_update">আবহাওয়া আপডেট</string>
+    <string name="soil_health">মাটির স্বাস্থ্য</string>
+    
+    <!-- Scan Screen -->
+    <string name="point_camera_at_leaf">ক্যামেরা পাতার দিকে তাক করুন</string>
+    <string name="tap_to_capture">ক্যাপচার করতে ট্যাপ করুন</string>
+    <string name="analyzing">বিশ্লেষণ হচ্ছে…</string>
+    <string name="select_from_gallery">গ্যালারি থেকে নির্বাচন করুন</string>
+    <string name="take_photo">ছবি তুলুন</string>
+    
+    <!-- Result Screen -->
+    <string name="detection_result">শনাক্তকরণ ফলাফল</string>
+    <string name="disease_detected">রোগ শনাক্ত হয়েছে</string>
+    <string name="plant_healthy">গাছ সুস্থ আছে</string>
+    <string name="confidence">আত্মবিশ্বাস</string>
+    <string name="treatment">চিকিৎসা</string>
+    <string name="chemical_treatment">রাসায়নিক চিকিৎসা</string>
+    <string name="organic_treatment">জৈব চিকিৎসা</string>
+    <string name="prevention">প্রতিরোধমূলক পরামর্শ</string>
+    <string name="symptoms">লক্ষণ</string>
+    <string name="save_result">ফলাফল সংরক্ষণ করুন</string>
+    <string name="share_result">শেয়ার করুন</string>
+    
+    <!-- History Screen -->
+    <string name="scan_history">স্ক্যান ইতিহাস</string>
+    <string name="no_history">এখনও কোনো স্ক্যান নেই</string>
+    <string name="clear_history">ইতিহাস মুছুন</string>
+    <string name="delete_scan">মুছুন</string>
+    
+    <!-- Weather Screen -->
+    <string name="current_weather">বর্তমান আবহাওয়া</string>
+    <string name="forecast">৭ দিনের পূর্বাভাস</string>
+    <string name="temperature">তাপমাত্রা</string>
+    <string name="humidity">আর্দ্রতা</string>
+    <string name="wind_speed">বাতাসের গতি</string>
+    <string name="rainfall">বৃষ্টিপাত</string>
+    <string name="location_required">আবহাওয়ার জন্য অবস্থান প্রয়োজন</string>
+    <string name="enable_location">অবস্থান সক্রিয় করুন</string>
+    
+    <!-- Encyclopedia -->
+    <string name="crop_encyclopedia">ফসল বিশ্বকোষ</string>
+    <string name="search_crops">ফসল খুঁজুন</string>
+    <string name="common_diseases">সাধারণ রোগ</string>
+    <string name="crop_details">ফসলের বিবরণ</string>
+    <string name="season">মৌসুম</string>
+    <string name="sowing_time">বপনের সময়</string>
+    <string name="harvest_time">ফসল কাটার সময়</string>
+    <string name="soil_type">মাটির ধরন</string>
+    <string name="water_needs">পানির প্রয়োজন</string>
+    
+    <!-- FAQ -->
+    <string name="kcc_faq">কিষাণ কল সেন্টার FAQ</string>
+    <string name="search_faq">প্রশ্ন খুঁজুন</string>
+    <string name="no_results">কোনো ফলাফল পাওয়া যায়নি</string>
+>
+    <!-- Soil -->
+    <string name="soil_dashboard">মাটি ড্যাশবোর্ড</string>
+    <string name="soil_test">মাটি পরীক্ষা</string>
+    <string name="fertilizer_calculator">সার ক্যালকুলেটর</string>
+    <string name="soil_moisture">মাটির আর্দ্রতা</string>
+    <string name="soil_health_card">মাটি স্বাস্থ্য কার্ড</string>
+    <string name="enter_soil_values">মাটির মান প্রবেশ করুন</string>
+    <string name="nitrogen">নাইট্রোজেন (N)</string>
+    <string name="phosphorus">ফসফরাস (P)</string>
+    <string name="potassium">পটাশিয়াম (K)</string>
+    <string name="ph_level">pH স্তর</string>
+    <string name="ec_value">EC মান</string>
+    <string name="organic_carbon">জৈব কার্বন</string>
+    <string name="soil_type_label">মাটির ধরন</string>
+    <string name="analyze_soil">মাটি বিশ্লেষণ করুন</string>
+    <string name="health_score">স্বাস্থ্য স্কোর</string>
+    <string name="recommendations">সুপারিশ</string>
+    <string name="field_name">জমির নাম</string>
+    <string name="field_size">জমির আকার (একর)</string>
+    
+    <!-- Settings -->
+    <string name="language">ভাষা</string>
+    <string name="select_language">ভাষা নির্বাচন করুন</string>
+    <string name="location">অবস্থান</string>
+    <string name="about">সম্পর্কে</string>
+    <string name="version">সংস্করণ</string>
+    <string name="privacy_policy">গোপনীয়তা নীতি</string>
+    <string name="terms_of_service">সেবার শর্তাবলী</string>
+    
+    <!-- Common -->
+    <string name="loading">লোড হচ্ছে…</string>
+    <string name="error">ত্রুটি</string>
+    <string name="retry">আবার চেষ্টা করুন</string>
+    <string name="ok">ঠিক আছে</string>
+    <string name="cancel">বাতিল করুন</string>
+    <string name="save">সংরক্ষণ করুন</string>
+    <string name="delete">মুছুন</string>
+    <string name="search">খুঁজুন</string>
+    <string name="no_internet">ইন্টারনেট সংযোগ নেই</string>
+    <string name="permission_required">অনুমতি প্রয়োজন</string>
+    <string name="camera_permission_message">গাছ স্ক্যান করতে ক্যামেরা অনুমতি প্রয়োজন</string>
+    <string name="location_permission_message">আবহাওয়া আপডেটের জন্য অবস্থান অনুমতি প্রয়োজন</string>
+    <string name="grant_permission">অনুমতি দিন</string>
+</resources>

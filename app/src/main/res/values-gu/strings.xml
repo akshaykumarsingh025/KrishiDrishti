@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">કૃષિ દૃષ્ટિ</string>
+    <string name="app_tagline">ફોટો લો. ઓળખો. સારવાર કરો.</string>
+    
+    <!-- Navigation -->
+    <string name="nav_home">હોમ</string>
+    <string name="nav_scan">સ્કેન</string>
+    <string name="nav_history">ઇતિહાસ</string>
+    <string name="nav_weather">હવામાન</string>
+    <string name="nav_encyclopedia">વિશ્વકોશ</string>
+    <string name="nav_faq">FAQ</string>
+    <string name="nav_soil">જમીન</string>
+    <string name="nav_settings">સેટિંગ્સ</string>
+    
+    <!-- Home Screen -->
+    <string name="welcome_message">કૃષિ દૃષ્ટિમાં સ્વાગત છે</string>
+    <string name="quick_scan">ઝડપી સ્કેન</string>
+    <string name="recent_scans">તાજેતરની સ્કેન</string>
+    <string name="weather_update">હવામાન અપડેટ</string>
+    <string name="soil_health">જમીનનું સ્વાસ્થ્ય</string>
+    
+    <!-- Scan Screen -->
+    <string name="point_camera_at_leaf">કૅમેરાને પાંદ્રૂપિની દિશામાં રાખો</string>
+    <string name="tap_to_capture">કૅપ્ચર કરવા ટૅપ કરો</string>
+    <string name="analyzing">વિશ્લેષણ થઇ રહ્યું છે…</string>
+    <string name="select_from_gallery">ગેલરીમાંથી પસંદ કરો</string>
+    <string name="take_photo">ફોટો લો</string>
+    
+    <!-- Result Screen -->
+    <string name="detection_result">શોધ પરિણામ</string>
+    <string name="disease_detected">રોગ શોધાયો</string>
+    <string name="plant_healthy">છોડ સ્વસ્થ છે</string>
+    <string name="confidence">વિશ્વાસ</string>
+    <string name="treatment">સારવાર</string>
+    <string name="chemical_treatment">રાસાયણિક સારવાર</string>
+    <string name="organic_treatment">સેવ્ડ સારવાર</string>
+    <string name="prevention">નિવારણ સલાહ</string>
+    <string name="symptoms">લક્ષણો</string>
+    <string name="save_result">પરિણામ સાચવો</string>
+    <string name="share_result">શેર કરો</string>
+    
+    <!-- History Screen -->
+    <string name="scan_history">સ્કેન ઇતિહાસ</string>
+    <string name="no_history">હજુ સુધી કોઈ સ્કેન નથી</string>
+    <string name="clear_history">ઇતિહાસ સાફ કરો</string>
+    <string name="delete_scan">દૂર કરો</string>
+    
+    <!-- Weather Screen -->
+    <string name="current_weather">હાલનું હવામાન</string>
+    <string name="forecast">7 દિવસનું અનુમાન</string>
+    <string name="temperature">તાપમાન</string>
+    <string name="humidity">ભેજ</string>
+    <string name="wind_speed">પવનની ગતિ</string>
+    <string name="rainfall">વરસાદ</string>
+    <string name="location_required">હવામાન માટે સ્થાન જરૂરી છે</string>
+    <string name="enable_location">સ્થાન સક્રિય કરો</string>
+    
+    <!-- Encyclopedia -->
+    <string name="crop_encyclopedia">પાક વિશ્વકોશ</string>
+    <string name="search_crops">પાક શોધો</string>
+    <string name="common_diseases">સામાન્ય રોગ</string>
+    <string name="crop_details">પાક વિગતો</string>
+    <string name="season">ઋતુ</string>
+    <string name="sowing_time">વવણીનો સમય</string>
+    <string name="harvest_time">કાપણીનો સમય</string>
+    <string name="soil_type">જમીનનો પ્રકાર</string>
+    <string name="water_needs">પાણીની જરૂરિયાત</string>
+    
+    <!-- FAQ -->
+    <string name="kcc_faq">કિસાન કોલ સેન્ટર FAQ</string>
+    <string name="search_faq">પ્રશ્નો શોધો</string>
+    <string name="no_results">કોઈ પરિણામ મળ્યું નથી</string>
+    
+    <!-- Soil -->
+    <string name="soil_dashboard">જમીન ડૅશબોર્ડ</string>
+    <string name="soil_test">જમીન પરીક્ષણ</string>
+    <string name="fertilizer_calculator">ખાત કૅલ્કુલેટર</string>
+    <string name="soil_moisture">જમીનનો ભેજ</string>
+    <string name="soil_health_card">જમીન સ્વાસ્થ્ય કાર્ડ</string>
+    <string name="enter_soil_values">જમીનની કિંમતો દાખલ કરો</string>
+    <string name="nitrogen">નાઇટ્રોજન (N)</string>
+    <string name="phosphorus">ફૉસ્ફરસ (P)</string>
+    <string name="potassium">પોટૈશિયમ (K)</string>
+    <string name="ph_level">pH સ્તર</string>
+    <string name="ec_value">EC કિંમત</string>
+    <string name="organic_carbon">સેવ્ડ કાર્બન</string>
+    <string name="soil_type_label">જમીનનો પ્રકાર</string>
+    <string name="analyze_soil">જમીનનું વિશ્લેષણ કરો</string>
+    <string name="health_score">સ્વાસ્થ્ય સ્કોર</string>
+    <string name="recommendations">ભલામણો</string>
+    <string name="field_name">ખેતરનું નામ</string>
+    <string name="field_size">ખેતરનું કદ (એકર)</string>
+    
+    <!-- Settings -->
+    <string name="language">ભાષા</string>
+    <string name="select_language">ભાષા પસંદ કરો</string>
+    <string name="location">સ્થાન</string>
+    <string name="about">વિશે</string>
+    <string name="version">સંસ્કરણ</string>
+    <string name="privacy_policy">ગુપ્તતા નીતિ</string>
+    <string name="terms_of_service">સેવા શરતો</string>
+    
+    <!-- Common -->
+    <string name="loading">લોડ થઇ રહ્યું છે…</string>
+    <string name="error">ભૂલ</string>
+    <string name="retry">ફરી પ્રયત્ન કરો</string>
+    <string name="ok">ઠીક છે</string>
+    <string name="cancel">રદ કરો</string>
+    <string name="save">સાચવો</string>
+    <string name="delete">દૂર કરો</string>
+    <string name="search">શોધો</string>
+    <string name="no_internet">ઈન્ટરનેટ કનેક્શન નથી</string>
+    <string name="permission_required">પરવાનગી જરૂરી છે</string>
+    <string name="camera_permission_message">છોડની ઓળખ કરવા માટે કૅમેરાની પરવાનગી જરૂરી છે</string>
+    <string name="location_permission_message">હવામાન અપડેટ માટે સ્થાનની પરવાનગી જરૂરી છે</string>
+    <string name="grant_permission">પરવાનગી આપો</string>
+</resources>

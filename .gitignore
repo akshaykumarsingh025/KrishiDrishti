@@ -1,0 +1,27 @@
+# Gradle
+.gradle
+/build/
+app/build/
+*.tflite
+*.apk
+*.aab
+
+# IDEs
+.idea/
+*.iml
+local.properties
+
+# Python
+venv/
+tf210-env/
+__pycache__/
+*.pyc
+*.pyo
+
+# Datasets & Outputs
+/dataset/
+/output/
+
+# OS specific
+.DS_Store
+Thumbs.db
